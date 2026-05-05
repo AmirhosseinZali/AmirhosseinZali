@@ -1,16 +1,17 @@
-## Hi there 👋
+<h1 align="center">Hi there I'm AmirhosseinZali 👋</h1>
 
-<!--
-**AmirhosseinZali/AmirhosseinZali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">GitHub Stats</h2>
+<div> 
+<p align="center">
+  <a href="https://github.com/AmirhosseinZali"><img alt="AmirhosseinZali's Github Stats" src="https://github-readme-stats-fast.vercel.app/api?username=AmirhosseinZali&show_icons=true&theme=apprentice&border_radius=16"/></a>
+</p>
+</div>
+<br>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+<div>
+<h2 align="center">Page Views</h2>
+<div align="center">
+<img src="https://count.getloli.com/@AmirhosseinZali?name=AmirhosseinZali&theme=nixietube-1&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" />
+  </div>
+<br>
