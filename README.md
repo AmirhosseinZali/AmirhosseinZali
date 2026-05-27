@@ -12,6 +12,6 @@
 <div>
 <h2 align="center">Page Views</h2>
 <div align="center">
-<img src="https://count.getloli.com/@AmirhosseinZali?name=AmirhosseinZali&theme=nixietube-1&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" />
+<img src="https://count.getloli.com/@AmirhosseinZali?name=AmirhosseinZali&theme=booru-lewd&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" />
   </div>
 <br>
